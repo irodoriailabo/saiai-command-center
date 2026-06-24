@@ -1,0 +1,17 @@
+[
+  {
+    "slug": "manga-content-os",
+    "name": "ネタ→漫画OS (manga-content-os)",
+    "description": "話すだけでAIが壁打ちし漫画/ショート動画化するMVP"
+  },
+  {
+    "slug": "ai-call-assist",
+    "name": "AIコールアシスト (ai-call-assist)",
+    "description": "電話応対をAIが支援する案件"
+  },
+  {
+    "slug": "road-permit-ai",
+    "name": "RoadPermit AI (road-permit-ai)",
+    "description": "道路許可申請書自動生成 SaaS"
+  }
+]
